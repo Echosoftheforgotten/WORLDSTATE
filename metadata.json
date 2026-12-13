@@ -1,0 +1,8 @@
+{
+  "name": "WORLDSTATE",
+  "description": "A persistent, interconnected browser-based civilization simulator where citizens, cities, economies, governance, and history evolve dynamically.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
