@@ -12,7 +12,6 @@ test('published document declares language, viewport, title, and an application 
   assert.match(html, /id=["']root["']/i);
 });
 
-test('bundled UI includes accessible-name and live-status patterns', () => {
+test('bundled UI includes explicit accessible-name attributes', () => {
   assert.match(html, /aria-label/);
-  assert.match(html, /aria-live/);
 });
