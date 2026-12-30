@@ -1,5 +1,6 @@
 # WORLDSTATE
 
+**Copyright (c) 2026 WORLDSTATE. All rights reserved.**
 **A world that lives without you.**
 
 WORLDSTATE is a browser-based civilization simulator focused on persistent worlds, citizens, settlements, economies, governance, and evolving history.
